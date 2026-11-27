@@ -230,6 +230,10 @@ def editar_matricula_final(id_mat):
     
     nota = request.form['nota']
 
+    if nota > 10 or nota < 0:
+        flash("Erro: Nota inválida!", "danger")
+        return redirect(url_for('matriculas.pagina_matriculas'))
+
     frequencia = request.form['frequencia']
 
     conn = get_db_connection()

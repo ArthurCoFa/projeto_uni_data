@@ -7,7 +7,7 @@
     <p><br></p>
 
     <h3>Atualizar informações do Curso</h3>
-    <form action="/cursos/atualizar-curso/{{ curso.id_curso }}" method="POST">
+    <form action="/cursos/editar-curso/{{ curso.id_curso }}/atualizar" method="POST">
 
         <label for="nome">
             <input type="text" name="nome" placeholder="Nome do curso" value="{{ curso.nome }}" required>

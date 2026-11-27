@@ -97,11 +97,11 @@
                 <li class="page-item {% if page <= 1 %}disabled{% endif %}">
                     <a class="page-link" href="/alunos?page={{ page - 1 }}&busca={{ busca }}">Anterior</a>
                 </li>
-                <li class="page-item {% if page >= total_paginas %}disabled{% endif %}">
+                <li class="page-item {% if page >= total_de_paginas %}disabled{% endif %}">
                     <a class="page-link" href="/alunos?page={{ page + 1 }}&busca={{ busca }}">Próximo</a>
                 </li>
-                <li class="page-item {% if page >= total_paginas %}disabled{% endif %}">
-                    <a class="page-link" href="/alunos?page={{ total_paginas }}&busca={{ busca }}">Última página</a>
+                <li class="page-item {% if page >= total_de_paginas %}disabled{% endif %}">
+                    <a class="page-link" href="/alunos?page={{ total_de_paginas }}&busca={{ busca }}">Última página</a>
                 </li>
             </ul>
         </nav>
